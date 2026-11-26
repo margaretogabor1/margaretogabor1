@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi there 👋
+I'm Margaret.
 
-<!--
-**margaretogabor1/margaretogabor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer| Creative Thinker| Product Builder
+I build digital experiences where technology meets creativity and thoughtful design.
+I'm interested in creating functional, intuitive, and scalable digital products that solve real-world problems. I believe great software goes beyond writing code -it's about understanding people, solving problems, and building experiences that matter. I'm also open for collaboration.
 
-Here are some ideas to get you started:
+What I Do
+. Build responsive and user-focused web experiences.
+. Turn ideas and designs into functional digital products.
+. Focus on clean interfaces, usability, and functionality.
+. Explore modern technologies and innovative approaches to software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack
+Currently Working With
+
+HTML | CSS | JavaScript | Tailwind CSS | React | TypeScript | Node.js | PostgreSQL | Git | GitHub
+
+📧=margaretogabordev1@gmail.com
+
+What Drives Me
+Technology is more than a tool. It's an opportunity to create, innovate, and solve problems at scale. 
+I'm interested in the intersection of software engineering, product development, and emerging technologies.
+
+Building with purpose. Creating with intention. Innovating through technology.
